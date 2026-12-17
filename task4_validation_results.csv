@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (supplied case T08),Output = 1,Output = 1,PASS,"Supplied T08: reset=0, enable=1, input_a=1, input_b=1; computed output=1."
+T02,Missing input (synthetic; input_b blank),Reject / flag missing input; do not calculate output,REJECTED: input_b is missing; output left undefined,PASS,Synthetic negative test; missing input detected before Boolean evaluation.
+T03,Constraint violation (synthetic; input_a=2),Reject non-binary input; do not calculate output,"REJECTED: input_a=2 is outside allowed set {0,1}",PASS,Synthetic negative test; binary-domain constraint enforced.
